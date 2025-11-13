@@ -6,6 +6,10 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Simple student management system</h1>
+    <h1>Simple php login project</h1>
+
+    <div>
+        <a href="./create.php">Add new user</a>
+    </div>
 </body>
 </html>
